@@ -1,0 +1,37 @@
+{
+  "source_audit": [
+    {
+      "filename": "rhino.log",
+      "size_bytes": 3187907,
+      "md5": "c0d0093eb1664cd7b73f3a5225ae3f30",
+      "sha256": "64e6d55b76660eb3aaa41572c1d04e4452510a343bbf42e844424827dedfddb2",
+      "match": true
+    },
+    {
+      "filename": "rhino2.log",
+      "size_bytes": 292604,
+      "md5": "cd21eaf4acfb50f71ffff857d7968341",
+      "sha256": "41939d5de0556b70279056572dee44b6fd84cd05b0788cfd0b6f52f37b161dde",
+      "match": true
+    },
+    {
+      "filename": "rhino3.log",
+      "size_bytes": 226094,
+      "md5": "7e29f9d67346df25faaf18efcd95fc30",
+      "sha256": "7b0304f5e88a30c305a99b5a1e2977bced5b9c94da6f458f887bb39966bbfc46",
+      "match": true
+    },
+    {
+      "filename": "RHINOUSB.dd",
+      "size_bytes": 259506176,
+      "md5": "80348c58eec4c328ef1f7709adc56a54",
+      "sha256": "ce550424200a997c61b413941c8ef4df9619a2f96579674952294a176a32be65",
+      "match": true
+    }
+  ],
+  "validated_images": 8,
+  "total_image_bytes": 653916,
+  "unique_sha256": 8,
+  "ninth_imported": false,
+  "visual_uniqueness": "Manual review required; hash comparison alone does not establish visual uniqueness."
+}
